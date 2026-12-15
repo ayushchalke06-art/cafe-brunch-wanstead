@@ -1,6 +1,5 @@
 import { FormEvent, useState } from 'react';
 import { CalendarDays, CheckCircle2, Loader2, Mail, Users } from 'lucide-react';
-import { supabase } from '../lib/supabase';
 import { Reveal } from './Reveal';
 
 const menuTypes = [
@@ -10,6 +9,8 @@ const menuTypes = [
   'Hampers & Gift Boxes',
   'Not sure yet — advise me',
 ];
+
+const CATERING_EMAIL = 'roniscatering@example.com';
 
 interface FormState {
   name: string;
@@ -39,7 +40,6 @@ const inputClass =
 export function CateringForm() {
   const [form, setForm] = useState<FormState>(initialState);
   const [status, setStatus] = useState<Status>('idle');
-  const [errorMsg, setErrorMsg] = useState('');
 
   const update = (field: keyof FormState) => (
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
@@ -48,28 +48,30 @@ export function CateringForm() {
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus('submitting');
-    setErrorMsg('');
 
-    const { error } = await supabase.from('catering_inquiries').insert({
-      name: form.name.trim(),
-      email: form.email.trim(),
-      phone: form.phone.trim() || null,
-      event_date: form.eventDate,
-      guest_count: Number(form.guestCount),
-      menu_type: form.menuType,
-      message: form.message.trim() || null,
-    });
+    const subject = `Catering enquiry — ${form.menuType} (${form.guestCount} guests)`;
+    const bodyLines = [
+      `Name: ${form.name}`,
+      `Email: ${form.email}`,
+      form.phone ? `Phone: ${form.phone}` : null,
+      `Event date: ${form.eventDate}`,
+      `Guest count: ${form.guestCount}`,
+      `Menu type: ${form.menuType}`,
+      '',
+      form.message,
+    ].filter((line): line is string => line !== null);
 
-    if (error) {
-      setErrorMsg(
-        'Something went wrong sending your request. Please try again, or call us on 07307 900486.',
-      );
+    const mailtoUrl = `mailto:${CATERING_EMAIL}?subject=${encodeURIComponent(
+      subject,
+    )}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+
+    try {
+      window.location.href = mailtoUrl;
+      setForm(initialState);
+      setStatus('success');
+    } catch {
       setStatus('error');
-      return;
     }
-
-    setForm(initialState);
-    setStatus('success');
   }
 
   return (
@@ -129,11 +131,11 @@ export function CateringForm() {
                     <CheckCircle2 className="h-8 w-8 text-terracotta" />
                   </span>
                   <h3 className="mt-5 font-display text-2xl font-semibold text-espresso">
-                    Request received!
+                    Your email app is opening!
                   </h3>
                   <p className="mt-3 max-w-sm text-sm leading-relaxed text-espresso-soft">
-                    Thank you — we've got your enquiry and will reply within one working day with a
-                    tailored quote. For anything urgent, call 07307 900486.
+                    We've prepared your enquiry as an email — just press send in your mail app and
+                    we'll reply within one working day. Prefer to call? Dial 07307 900486.
                   </p>
                   <button
                     type="button"
@@ -243,7 +245,7 @@ export function CateringForm() {
 
                   {status === 'error' && (
                     <p className="rounded-2xl border border-terracotta/30 bg-terracotta-50 px-4 py-3 text-sm text-terracotta-deep">
-                      {errorMsg}
+                      Something went wrong opening your email app. Please call us on 07307 900486.
                     </p>
                   )}
 
@@ -255,14 +257,14 @@ export function CateringForm() {
                     {status === 'submitting' ? (
                       <>
                         <Loader2 className="h-4 w-4 animate-spin" />
-                        Sending…
+                        Opening email…
                       </>
                     ) : (
                       'Request a Catering Quote'
                     )}
                   </button>
                   <p className="text-center text-xs text-espresso-soft">
-                    We'll only use your details to reply to this enquiry.
+                    Submitting opens your email app with the enquiry pre-filled.
                   </p>
                 </form>
               )}
