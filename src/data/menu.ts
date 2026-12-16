@@ -15,126 +15,106 @@ export interface MenuCategory {
 export const menuCategories: MenuCategory[] = [
   {
     id: 'breakfast',
-    label: 'Breakfast & Brunch',
+    label: 'All-Day Breakfast & Fry-Ups',
     items: [
       {
+        name: 'The Wanstead Full English',
+        description: 'Two free-range eggs, crispy back bacon, Cumberland sausages, hash browns, baked beans, grilled tomato & buttered toast.',
+        price: '£10.95',
+        image:
+          'https://images.pexels.com/photos/30925494/pexels-photo-30925494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        popular: true,
+      },
+      {
         name: 'Egg Benedict',
-        description: 'Poached eggs, ham & silky hollandaise on a toasted English muffin.',
-        price: '£11.50',
+        description: 'Two soft poached eggs, carved Wiltshire ham & rich hollandaise sauce on a toasted English muffin.',
+        price: '£9.95',
         image:
           'https://images.pexels.com/photos/5620668/pexels-photo-5620668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
         popular: true,
       },
       {
-        name: 'Vegan VG Breakfast',
-        description: 'Grilled tomatoes, mushrooms, avocado, baked beans & sourdough — fully plant-based.',
-        price: '£10.50',
+        name: 'Eggs Royale with Smoked Salmon',
+        description: 'Poached eggs & Oak-smoked Scottish salmon on toasted sourdough, finished with velvety hollandaise.',
+        price: '£11.50',
         image:
-          'https://images.pexels.com/photos/6955642/pexels-photo-6955642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+          'https://images.pexels.com/photos/3768001/pexels-photo-3768001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
         popular: true,
       },
       {
-        name: 'English Breakfast Veggie Set 5',
-        description: 'Our five vegetarian favourites, served together on one generous plate.',
-        price: '£11.00',
+        name: 'Garden Veggie Breakfast',
+        description: 'Poached or fried eggs, grilled halloumi, smashed avocado, mushrooms, grilled tomato, beans & sourdough toast.',
+        price: '£10.25',
         image:
           'https://images.pexels.com/photos/4109532/pexels-photo-4109532.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
       {
-        name: 'Breakfast Platter',
-        description: 'A spread of eggs, bacon, sausage, tomato & toast — made for sharing.',
-        price: '£14.90',
-        image:
-          'https://images.pexels.com/photos/30925494/pexels-photo-30925494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'Bacon Egg Sausage',
-        description: 'The classic trio, cooked to order and stacked on buttered toast.',
-        price: '£9.90',
-        image:
-          'https://images.pexels.com/photos/8480765/pexels-photo-8480765.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'Scrambled Eggs with Scottish Smoked Salmon',
-        description: 'Soft scrambled eggs with delicately smoked Scottish salmon on sourdough.',
-        price: '£12.90',
-        image:
-          'https://images.pexels.com/photos/3768001/pexels-photo-3768001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'Poached Eggs and Bacon Toast',
-        description: 'Runny poached eggs & crispy bacon atop thick-cut granary toast.',
+        name: 'Smashed Avocado & Poached Eggs',
+        description: 'Seasoned Hass avocado on artisan toasted sourdough with two runny poached eggs & chilli flakes.',
         price: '£9.50',
         image:
-          'https://images.pexels.com/photos/7244372/pexels-photo-7244372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+          'https://images.pexels.com/photos/793785/pexels-photo-793785.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
       {
-        name: 'Tartine Avocat Bacon',
-        description: 'Smashed avocado & bacon on open-faced toasted bread, with a lemon kick.',
-        price: '£10.20',
+        name: 'Spanish Omelette',
+        description: 'Three-egg fluffy omelette folded with diced potatoes, sweet onions, peppers & melted cheddar, served with salad.',
+        price: '£8.95',
         image:
-          'https://images.pexels.com/photos/793785/pexels-photo-793785.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+          'https://images.pexels.com/photos/8480765/pexels-photo-8480765.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
     ],
   },
   {
     id: 'sweet',
-    label: 'Sweet, Bakery & Bowls',
+    label: 'Pancakes, French Toast & Bowls',
     items: [
       {
-        name: 'Homemade Granola',
-        description: 'Baked in-house, served with Greek yoghurt, honey & fresh berries.',
-        price: '£7.50',
+        name: 'American Pancake Stack',
+        description: 'Fluffy buttermilk pancakes layered with crispy streaky bacon or fresh seasonal berries & pure maple syrup.',
+        price: '£8.95',
         image:
-          'https://images.pexels.com/photos/30529077/pexels-photo-30529077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+          'https://images.pexels.com/photos/22873812/pexels-photo-22873812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
         popular: true,
       },
       {
-        name: 'Porridge',
-        description: 'Slow-cooked oats with your choice of compote, honey or banana & nut butter.',
-        price: '£6.50',
-        image:
-          'https://images.pexels.com/photos/1321884/pexels-photo-1321884.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-        popular: true,
-      },
-      {
-        name: 'Homemade Almond Croissant Cookies',
-        description: 'Buttery, frangipane-filled treats baked fresh every morning.',
-        price: '£3.20',
-        image:
-          'https://images.pexels.com/photos/20002837/pexels-photo-20002837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'French Toast',
-        description: 'Brioche soaked in vanilla custard, griddled & dusted with cinnamon sugar.',
-        price: '£8.90',
+        name: 'Brioche French Toast',
+        description: 'Thick-cut golden brioche dipped in vanilla-cinnamon egg batter, topped with berries, honey & Greek yoghurt.',
+        price: '£8.75',
         image:
           'https://images.pexels.com/photos/11243321/pexels-photo-11243321.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
       {
-        name: 'Pancake (with Maple Syrup)',
-        description: 'A stack of fluffy pancakes with proper Canadian maple syrup & butter.',
-        price: '£8.50',
+        name: 'Berry Granola & Greek Yoghurt Bowl',
+        description: 'Crunchy toasted oat granola layered with thick Greek yoghurt, wildflower honey & fresh forest berries.',
+        price: '£6.95',
         image:
-          'https://images.pexels.com/photos/22873812/pexels-photo-22873812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+          'https://images.pexels.com/photos/30529077/pexels-photo-30529077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      },
+      {
+        name: 'Warm Honey & Banana Porridge',
+        description: 'Creamy rolled oats slow-cooked to order with sliced banana, cinnamon & a drizzle of blossom honey.',
+        price: '£5.95',
+        image:
+          'https://images.pexels.com/photos/1321884/pexels-photo-1321884.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
     ],
   },
   {
     id: 'lunch',
-    label: 'Lunch & Sandwiches',
+    label: 'Lunch, Burgers & Melts',
     items: [
       {
-        name: 'Roasted Aubergine Focaccia Sandwich',
-        description: 'Mediterranean roasted aubergine, rocket & pesto on our own focaccia.',
+        name: 'Chicken Escalope Ciabatta',
+        description: 'Crispy golden chicken breast with melted cheddar, crisp lettuce & garlic mayo on warm toasted ciabatta.',
         price: '£9.50',
         image:
           'https://images.pexels.com/photos/14410236/pexels-photo-14410236.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        popular: true,
       },
       {
-        name: 'Chicken with Rice and Salad',
-        description: 'Herb-marinated grilled chicken with seasoned rice & a crisp side salad.',
-        price: '£12.50',
+        name: 'Grilled Chicken & Halloumi Plate',
+        description: 'Herb-marinated chicken breast, griddled Cypriot halloumi, seasoned rice & fresh Mediterranean house salad.',
+        price: '£11.95',
         image:
           'https://images.pexels.com/photos/6646078/pexels-photo-6646078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
@@ -142,34 +122,27 @@ export const menuCategories: MenuCategory[] = [
   },
   {
     id: 'drinks',
-    label: 'Coffee & Fresh Drinks',
+    label: 'Barista Coffee, Shakes & Juices',
     items: [
       {
         name: 'Flat White',
-        description: 'Double shot of our house espresso with velvety steamed milk.',
-        price: '£3.40',
+        description: 'Double shot of freshly ground espresso topped with silky, micro-foamed whole or oat milk.',
+        price: '£3.30',
         image:
           'https://images.pexels.com/photos/9949102/pexels-photo-9949102.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
         popular: true,
       },
       {
-        name: 'Espresso',
-        description: 'Rich, chocolatey single origin — short, strong & satisfying.',
-        price: '£2.20',
-        image:
-          'https://images.pexels.com/photos/2159123/pexels-photo-2159123.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'White Iced Mocha Latte',
-        description: 'Espresso over ice with white chocolate & cold milk. Sweet and smooth.',
-        price: '£4.50',
+        name: 'Iced Caramel & White Mocha Latte',
+        description: 'Chilled double espresso over ice with creamy milk & sweet white chocolate syrup.',
+        price: '£4.25',
         image:
           'https://images.pexels.com/photos/5337017/pexels-photo-5337017.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
       {
-        name: 'Fresh Orange Juice in Cup',
-        description: 'Squeezed fresh every morning — nothing added, nothing taken away.',
-        price: '£3.50',
+        name: 'Freshly Squeezed Orange Juice',
+        description: '100% pure Valencia oranges pressed fresh behind the counter every morning.',
+        price: '£3.60',
         image:
           'https://images.pexels.com/photos/158053/fresh-orange-juice-squeezed-refreshing-citrus-158053.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
@@ -177,35 +150,21 @@ export const menuCategories: MenuCategory[] = [
   },
   {
     id: 'catering',
-    label: 'Corporate & Event Catering',
+    label: 'Group Bookings & Local Catering',
     items: [
       {
-        name: 'Office Breakfast Boxes',
-        description: 'Individual breakfast boxes delivered to your desk — pastries, granola pots & fruit.',
-        price: 'from £8 pp',
+        name: 'Breakfast & Pastry Platters',
+        description: 'Freshly baked croissants, fruit pots & hot breakfast rolls prepared for Wanstead offices and family gatherings.',
+        price: 'from £7.50 pp',
         image:
           'https://images.pexels.com/photos/5814953/pexels-photo-5814953.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
       {
-        name: 'Corporate Lunch Platters',
-        description: 'Focaccia sandwiches, salads & sweets, arranged for sharing in the boardroom.',
-        price: 'from £12 pp',
+        name: 'Afternoon Sandwich & Wrap Boxes',
+        description: 'Assorted freshly made ciabattas, wraps, salads & cakes ready for collection on High Street.',
+        price: 'from £10.50 pp',
         image:
           'https://images.pexels.com/photos/34618704/pexels-photo-34618704.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'Seasonal Dinner Catering',
-        description: 'Mediterranean menus for evening events, from intimate dinners to full receptions.',
-        price: 'from £20 pp',
-        image:
-          'https://images.pexels.com/photos/4005229/pexels-photo-4005229.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      },
-      {
-        name: 'Hampers & Gift Boxes',
-        description: 'Beautifully packed hampers of our cakes, cookies & preserves — for clients or teams.',
-        price: 'from £25',
-        image:
-          'https://images.pexels.com/photos/20699855/pexels-photo-20699855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       },
     ],
   },
