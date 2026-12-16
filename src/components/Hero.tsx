@@ -16,17 +16,17 @@ export function Hero() {
       <div className="relative mx-auto flex max-w-6xl flex-col items-center px-4 py-20 text-center sm:px-6 md:py-32">
         <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-gold/50 bg-espresso/40 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-gold-light backdrop-blur">
           <MapPin className="h-3.5 w-3.5" />
-          Clerkenwell, London
+          Wanstead, London E11
         </span>
 
         <h1 className="max-w-3xl font-display text-4xl font-semibold leading-[1.15] text-cream sm:text-5xl md:text-6xl">
-          A New Look.{' '}
-          <span className="italic text-gold-light">The Same Heart.</span>
+          All-Day Breakfast.{' '}
+          <span className="italic text-gold-light">Made Fresh in Wanstead.</span>
         </h1>
 
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-cream/90 sm:text-lg">
-          Simple, homemade, irresistible English &amp; Mediterranean breakfast, brunch &amp; corporate
-          catering in the heart of Clerkenwell, London. £10–20 per person.
+          Hearty Full English fry-ups, Eggs Benedict, fluffy pancakes &amp; freshly ground barista
+          coffee on Wanstead High Street. £8–15 per person.
         </p>
 
         <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
@@ -42,7 +42,7 @@ export function Hero() {
             href="#catering"
             className="inline-flex items-center justify-center rounded-full border border-cream/40 bg-cream/10 px-7 py-3.5 text-sm font-semibold text-cream backdrop-blur transition-all hover:-translate-y-0.5 hover:bg-cream/20 sm:text-base"
           >
-            Office &amp; Event Catering
+            Group &amp; Event Catering
           </a>
         </div>
 
@@ -51,7 +51,7 @@ export function Hero() {
         </div>
 
         <p className="mt-8 flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-cream/70">
-          Open 6:00 AM – 4:00 PM · 39 Clerkenwell Rd, EC1M 5RS
+          Open 7:00 AM – 4:00 PM · 40 High St, Wanstead, E11 2RJ
         </p>
       </div>
     </section>
