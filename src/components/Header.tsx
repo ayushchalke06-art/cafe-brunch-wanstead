@@ -38,21 +38,21 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 md:h-20">
         <a href="#top" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-terracotta font-display text-lg font-bold text-cream">
-            R
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-terracotta font-display text-sm font-bold text-cream">
+            CB
           </span>
           <span
             className={`font-display text-lg font-semibold tracking-tight transition-colors duration-300 ${
               scrolled ? 'text-espresso' : 'text-white'
             }`}
           >
-            Roni's{' '}
+            Cafe Brunch{' '}
             <span
               className={`hidden font-normal transition-colors duration-300 sm:inline ${
                 scrolled ? 'text-espresso-soft' : 'text-white'
               }`}
             >
-              Breakfast &amp; Brunch
+              Wanstead
             </span>
           </span>
         </a>
